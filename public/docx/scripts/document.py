@@ -34,11 +34,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from defusedxml import minidom
-from ooxml.scripts.pack import pack_document
-from ooxml.scripts.validation.docx import DOCXSchemaValidator
-from ooxml.scripts.validation.redlining import RedliningValidator
+from public.docx.ooxml.scripts.pack import pack_document
+from public.docx.ooxml.scripts.validate import validate_document
+from public.docx.ooxml.scripts.validation.redlining import RedliningValidator
+from public.docx.ooxml.scripts.validation import DOCXSchemaValidator
 
-from .utilities import XMLEditor
+from public.docx.scripts.utilities import XMLEditor
 
 # Path to template files
 TEMPLATE_DIR = Path(__file__).parent / "templates"
